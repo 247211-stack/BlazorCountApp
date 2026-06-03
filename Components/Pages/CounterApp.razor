@@ -1,0 +1,141 @@
+﻿@page "/counter-app"
+@rendermode InteractiveServer
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+    }
+
+    .wrapper {
+        height: 85vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        width: 380px;
+        padding: 35px;
+        border-radius: 22px;
+        background: rgba(255, 255, 255, 0.75);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        text-align: center;
+        transition: 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+    .title {
+        font-size: 22px;
+        font-weight: 600;
+        color: #111827;
+        margin-bottom: 10px;
+    }
+
+    .count {
+        font-size: 70px;
+        font-weight: bold;
+        color: #4f46e5;
+        margin: 20px 0;
+        transition: 0.2s ease;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 11px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 15px;
+        cursor: pointer;
+        transition: 0.25s ease;
+    }
+
+        .btn:hover {
+            transform: scale(1.03);
+        }
+
+    .inc {
+        background: #4f46e5;
+        color: white;
+    }
+
+    .dec {
+        background: #10b981;
+        color: white;
+    }
+
+    .reset {
+        background: #ef4444;
+        color: white;
+    }
+
+    input {
+        width: 100%;
+        margin-top: 15px;
+        padding: 12px;
+        border-radius: 12px;
+        border: 1px solid #e5e7eb;
+        text-align: center;
+        font-size: 14px;
+        outline: none;
+    }
+
+        input:focus {
+            border-color: #4f46e5;
+            box-shadow: 0 0 8px rgba(79,70,229,0.3);
+        }
+
+    .footer {
+        margin-top: 15px;
+        font-size: 12px;
+        color: #6b7280;
+    }
+</style>
+
+<div class="wrapper">
+
+    <div class="card">
+
+        <div class="title">💎 Premium Counter App</div>
+
+        <div class="count">@count</div>
+
+        <button class="btn inc" @onclick="IncrementCount">
+            ➕ Increase
+        </button>
+
+        <button class="btn dec" @onclick="DecrementCount">
+            ➖ Decrease
+        </button>
+
+        <button class="btn reset" @onclick="ResetCount">
+            🔄 Reset
+        </button>
+
+        <input type="number"
+               @bind="count"
+               placeholder="Enter value manually" />
+
+        <div class="footer">
+            Built with Blazor • Premium UI Design • Binding Demo
+        </div>
+
+    </div>
+
+</div>
+
+@code {
+    private int count = 0;
+
+    private void IncrementCount() => count++;
+
+    private void DecrementCount() => count--;
+
+    private void ResetCount() => count = 0;
+}
