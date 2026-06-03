@@ -25,3 +25,5 @@ app.MapRazorComponents<App>()
     .AddInteractiveServerRenderMode();
 
 app.Run();
+
+// UseStatusCodePages added for custom 404 handling
