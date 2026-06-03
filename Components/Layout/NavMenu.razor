@@ -1,0 +1,31 @@
+﻿<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="">🧮 BlazorCountApp</a>
+    </div>
+</div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+
+    <nav class="nav flex-column px-2">
+
+        <!-- HOME -->
+        <div class="nav-item mb-2">
+            <NavLink class="nav-link d-flex align-items-center gap-2" href="" Match="NavLinkMatch.All">
+                <span class="bi bi-house-door-fill"></span>
+                🏠Home
+            </NavLink>
+        </div>
+
+        <!-- COUNTER APP (NEW) -->
+        <div class="nav-item mb-2">
+            <NavLink class="nav-link d-flex align-items-center gap-2" href="counter-app">
+                <span class="bi bi-plus-square-fill"></span>
+                🧮Counter App
+            </NavLink>
+        </div>
+
+    </nav>
+
+</div>
