@@ -15,3 +15,7 @@ A Blazor Server counter app demonstrating event handling and two-way data bindin
 
 ## How It Works
 The counter value is stored in a private int field. Each button click calls a method that updates the value, and Blazor re-renders the component automatically.
+
+
+## Status
+Project complete and tested locally.
