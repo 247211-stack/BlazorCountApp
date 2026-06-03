@@ -1,0 +1,88 @@
+﻿@page "/"
+
+<PageTitle>Home</PageTitle>
+
+<style>
+    body {
+        background: #f5f7fb;
+    }
+
+    .hero {
+        height: 85vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card-box {
+        width: 650px;
+        background: white;
+        border-radius: 18px;
+        padding: 40px;
+        text-align: center;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+    }
+
+    .title {
+        font-size: 34px;
+        font-weight: 700;
+        color: #111827;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+        color: #6b7280;
+        margin-bottom: 25px;
+    }
+
+    .highlight {
+        color: #4f46e5;
+        font-weight: bold;
+    }
+
+    .btn-box {
+        margin-top: 20px;
+    }
+
+    .btn-custom {
+        padding: 10px 18px;
+        border-radius: 10px;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .footer {
+        margin-top: 25px;
+        font-size: 12px;
+        color: gray;
+    }
+</style>
+
+<div class="hero">
+
+    <div class="card-box">
+
+        <div class="title">👋 Welcome to <span class="highlight">BlazorCountApp</span></div>
+
+        <div class="subtitle">
+            A simple and modern Blazor application built for learning
+            <br />
+            <b>Event Handling + Data Binding + UI Design</b>
+        </div>
+
+        <div class="btn-box">
+
+            <a class="btn btn-primary btn-custom" href="counter-app">
+                🧮 Go to Counter App
+            </a>
+
+        </div>
+
+        <div class="footer">
+            Built with Blazor • Clean UI • Student Project
+        </div>
+
+    </div>
+
+</div>
